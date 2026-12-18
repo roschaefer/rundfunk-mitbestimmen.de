@@ -1,3 +1,8 @@
+[[redirects]]
+from = "/statistik/count.js"
+to = "https://gc.zgo.at/count.js"
+status = 200
+
 [[edge_functions]]
 function = "goatcounter"
 path = "/statistik/count"
