@@ -132,18 +132,26 @@
         color: var(--muted);
         font-size: 0.92rem;
       }
+      @media (max-width: 840px) {
+        header {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
     </style>
   </head>
   <body>
     <header>
-      <a class="brand" href="../" aria-label="Rundfunk mitbestimmen">
+      <a class="brand" href="../">
         <span class="brand-mark" aria-hidden="true">R</span>
         <span>Rundfunk mitbestimmen</span>
       </a>
-      <nav aria-label="Rechtliches und Projektlinks">
-        <a href="../">Startseite</a>
+      <nav aria-label="Kontakt und Projektlinks">
+        <a href="../#kontakt">Kontakt</a>
         <a href="../impressum/">Impressum</a>
+        <a href="../datenschutz/" aria-current="page">Datenschutz</a>
         <a href="https://github.com/roschaefer/rundfunk-mitbestimmen">Quellcode</a>
+        <a href="https://github.com/roschaefer">Maintainer</a>
       </nav>
     </header>
 
