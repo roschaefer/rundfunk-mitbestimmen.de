@@ -9,8 +9,8 @@ at `/statistik/count`; `/statistik/count.js` proxies GoatCounter's script.
   Functions scope.
 - Netlify applies changed variables only with the next deploy.
 
-Run the shared tests from this site's root:
+Run the shared tests from this site's root with Node 24:
 
 ```sh
-node --experimental-strip-types integrations/goatcounter/goatcounter.test.ts
+node --test integrations/goatcounter/goatcounter.test.ts
 ```
