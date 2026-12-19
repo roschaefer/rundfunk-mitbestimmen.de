@@ -1,19 +1,16 @@
-# Hosted GoatCounter integration
+# GoatCounter
 
-The implementation is a git-splice at `integrations/goatcounter`, shared with
-both other sites. The Netlify entry point imports it; browser script URLs and
-collection routes remain configured in this site's existing files.
+Pageviews are counted through the shared integration spliced in at
+`integrations/goatcounter`; see its `README.md`. Its collection endpoint runs
+at `/statistik/count`; `/statistik/count.js` proxies GoatCounter's script.
 
-Before deploying this migration, add `GOATCOUNTER_SITE=rundfunk-mitbestimmen` to this
-Netlify site's production environment with Functions scope. Keep the existing
-`GOATCOUNTER_API_TOKEN`, with permission to count pageviews. Redeploy after
-changing environment variables. Edge Functions cannot read variables from
-`netlify.toml`.
+- The Netlify production environment needs `GOATCOUNTER_SITE=rundfunk-mitbestimmen`
+  and `GOATCOUNTER_API_TOKEN` (permission to count pageviews), with
+  Functions scope.
+- Netlify applies changed variables only with the next deploy.
 
 Run the shared tests from this site's root:
 
 ```sh
 node --experimental-strip-types integrations/goatcounter/goatcounter.test.ts
 ```
-
-See `integrations/goatcounter/README.md` for the integration's API and setup.
